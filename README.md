@@ -16,6 +16,7 @@ Here are some ideas to get you started:
 -->
 My name is Arief,
 
-  I am a Malaysian but I am based in New Zealand. Currently, I am going into my second year in Bachelor of Engineering with Honors in Software Engineering at the University of Otago. I am an aspiring software developer and AI engineer. I hope to learn skills such as both frontend and backend development as well as the life cycle of AI engineering. At this point, I know the basics in programming languages such as Java, Python and C++ and I plan to learn more by creating more projects in between my breaks.
+  I am a Malaysian but I am based in New Zealand. Currently, I am going into my second year at the University of Otago studying Bachelor of Engineering with Honours (Software Engineering). I am an aspiring software engineer. I know the programming basics in languages such as Java, Python and C++ and I plan to learn more by creating projects in between my semester breaks. 
 
 Hobbies: Running, Gym, Anime, Cooking
+Languages Spoken: Malay, English
