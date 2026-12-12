@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 My name is Arief,
 
-  I am a Malaysian but I am based in New Zealand. I am going into my second year at the University of Otago studying Bachelor of Engineering with Honours (Software Engineering). I am an aspiring software engineer. I know the programming basics in languages such as Java, Python and C++ and I plan to learn more by creating projects in between my semester breaks. I currently am in my summer break working on learning a new language, German and practicing for upcoming track and field champs. 
+  I am a Malaysian but I am based in New Zealand. I am going into my second year at the University of Otago studying Bachelor of Engineering with Honours (Software Engineering). I know the programming basics in languages such as Java, Python and C++ and I plan to learn more by creating projects in between my semester breaks. I currently am in my summer break working on learning a new language, German and practicing for upcoming track and field champs. 
 
 Hobbies: Running, Gym, Anime, Cooking
 Languages Spoken: Malay, English
